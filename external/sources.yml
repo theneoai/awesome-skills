@@ -52,6 +52,14 @@ sources:
     tags: [engineering-workflow, tdd, debugging, architecture, issue-management, token-efficiency, feedback-loops]
     home: https://github.com/mattpocock/skills
 
+  - slug: deadinternetstudios-100x-engineer-skill
+    url: https://github.com/DeadInternetStudios/100x-engineer-skill.git
+    license: MIT
+    category: individual-skill-pack
+    description: "Thirteen evidence-first engineering skills for Claude Code, Cursor, Codex and Pi: plan the work first, then check it with tests and formal checks on the stated model before calling it done, including prove-it, which requires a real check to be run after the last edit. The suite's skills call the companion 100x CLI (Node 22+) for the session clock, screenshots, the second-model judge, proof checks and reports; prove-it also ships on its own with no CLI needed."
+    tags: [engineering-workflow, planning, testing, verification, code-review, multi-platform]
+    home: https://github.com/DeadInternetStudios/100x-engineer-skill
+
   # ── Community curated lists ────────────────────────────────────────────
   - slug: sickn33-antigravity-awesome-skills
     url: https://github.com/sickn33/antigravity-awesome-skills.git

@@ -40,6 +40,7 @@ working copy, not a committed mirror.
 | Slug | Repo | License | What it is |
 |------|------|---------|-----------|
 | `mattpocock-skills` | [mattpocock/skills](https://github.com/mattpocock/skills) | MIT | Matt Pocock's opinionated engineering workflow skills: `/tdd`, `/diagnose`, `/zoom-out`, `/grill-with-docs`, `/triage`, `/improve-codebase-architecture`, `/caveman`. Built around the principle "build a reliable feedback loop first." Install: `npx skills@latest add mattpocock/skills`. |
+| `deadinternetstudios-100x-engineer-skill` | [DeadInternetStudios/100x-engineer-skill](https://github.com/DeadInternetStudios/100x-engineer-skill) | MIT | Thirteen evidence-first engineering skills (planning, testing, review) for Claude Code, Cursor, Codex and Pi, including prove-it, which requires a real check after the last edit before work is called done. The suite's skills use the companion 100x CLI (Node 22+); prove-it also ships standalone with no CLI needed. |
 
 ### Official (Anthropic)
 
