@@ -207,6 +207,14 @@ sources:
     tags: [security, pentesting, ctf, seclists, specialized]
     home: https://github.com/Eyadkelleh/awesome-claude-skills-security
 
+  - slug: tencent-rtc-agent-skills
+    url: https://github.com/Tencent-RTC/agent-skills.git
+    license: MIT
+    category: specialized-skill
+    description: "15 Agent Skills for integrating Tencent RTC real-time communication — chat, calls, conferences, live streaming, offline push and conversational AI — across Web, iOS, Android, HarmonyOS NEXT and Flutter; works with Claude Code, Cursor, CodeBuddy and Codex."
+    tags: [trtc, real-time-communication, rtc, multi-platform, specialized]
+    home: https://github.com/Tencent-RTC/agent-skills
+
   # ── Skill toolkits & frameworks ────────────────────────────────────────
   - slug: gotalab-cc-sdd
     url: https://github.com/gotalab/cc-sdd.git
