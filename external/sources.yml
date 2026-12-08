@@ -231,3 +231,12 @@ sources:
     description: Cross-platform skill that turns migration or rewrite requests into a disciplined document-driven workflow — analyze, decompose, track, execute. Works with Claude Code, Codex, and Cursor.
     tags: [spec-driven-development, migration, multi-platform, workflow]
     home: https://github.com/zhu1090093659/spec_driven_develop
+
+  - slug: imba-wallet-agent-mcp
+    url: https://github.com/IMBAwallet/agent-mcp
+    branch: main
+    license: MIT
+    category: plugin-marketplace
+    description: Official MIT cross-agent Skill (SKILL.md), Claude Code plugin marketplace, and hosted MCP servers for crypto-funded virtual Visa/Mastercard cards, 150+ country travel eSIMs, and ~20,000 digital gift cards.
+    tags: [payments, virtual-cards, esim, gift-cards, mcp, ed25519]
+    home: https://api-docs.imbawallet.com/agent
